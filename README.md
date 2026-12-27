@@ -16,7 +16,7 @@
 
 <br>
 
-<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23897/PIA23897.jpg?fit=clip&h=150&w=150" alt="NASA AI4Mars Curiosity rover terrain reference imagery" width="650">
+<img src="https://photojournal.jpl.nasa.gov/jpeg/PIA23897.jpg" alt="NASA Mars Rover Terrain" width="100%">
 
 *Martian terrain observed by the Curiosity rover's Navigation Cameras.*
 
@@ -159,7 +159,7 @@ It contains rover imagery and terrain annotations collected through citizen scie
 
 <div align="center">
 
-<img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23897/PIA23897.jpg?fit=clip&h=150&w=150" width="600" alt="Three Curiosity Navcam terrain examples from NASA AI4Mars">
+<img src="https://photojournal.jpl.nasa.gov/jpeg/PIA23897.jpg" alt="NASA AI4Mars terrain dataset" width="100%">
 
 *Curiosity rover terrain examples used to illustrate the AI4Mars annotation environment.*
 
